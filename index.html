@@ -1,13 +1,133 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>AstroPortal | Fronteiras Cósmicas</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* 1. Estilos Globais e Fundo Estelar */
+        body {
+            font-family: 'Orbitron', sans-serif; /* Fonte futurista */
+            background-color: #0d0d1a; /* Roxo escuro, quase preto */
+            color: #d1f4ff; /* Azul/Ciano claro para o texto */
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex; /* Para centralizar o conteúdo */
+            flex-direction: column;
+            align-items: center;
+            /* Adiciona uma imagem de fundo sutil de estrelas, se necessário
+            background-image: url('caminho/para/imagem/estrelas.jpg'); 
+            background-size: cover; */
+        }
+
+        /* 2. Estilos do Cabeçalho e Título Principal */
+        header {
+            width: 100%;
+            text-align: center;
+            padding: 40px 0;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #00ffff; /* Ciano Brilhante */
+            text-shadow: 0 0 15px #00ffff, 0 0 25px #00ffff; /* Efeito de Neon/Brilho */
+            letter-spacing: 5px;
+            text-transform: uppercase;
+        }
+        
+        /* 3. Estilos da Seção de Conteúdo */
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            background-color: rgba(18, 18, 30, 0.85); /* Fundo semi-transparente para o conteúdo */
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0, 255, 255, 0.4); /* Sombra brilhante */
+            border: 1px solid #00ffff;
+        }
+
+        h2 {
+            color: #aaffaa; /* Verde claro para títulos secundários */
+            border-bottom: 2px solid #aaffaa;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        p {
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        /* 4. Estilos do Menu de Navegação */
+        nav {
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(0, 255, 255, 0.3);
+            padding-bottom: 10px;
+        }
+
+        nav a {
+            color: #d1f4ff;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 5px 10px;
+            transition: color 0.3s, text-shadow 0.3s;
+        }
+
+        nav a:hover {
+            color: #00ffff;
+            text-shadow: 0 0 10px #00ffff;
+            border-bottom: 1px solid #00ffff;
+        }
+
+        /* 5. Estilo do Rodapé */
+        footer {
+            margin-top: auto; /* Empurra o rodapé para baixo */
+            width: 100%;
+            text-align: center;
+            padding: 15px 0;
+            border-top: 1px solid rgba(0, 255, 255, 0.1);
+            font-size: 0.9em;
+            color: #777799;
+        }
+
+    </style>
 </head>
 <body>
-    <center>
-        <h1>Site Vercel</h1>
-    </center>
+    
+    <header>
+        <h1>AstroPortal</h1>
+        <nav>
+            <a href="#">Explorar</a>
+            <a href="#">Missões</a>
+            <a href="#">Galeria</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Bem-vindo à Fronteira Final </h2>
+        <p>
+            Em um futuro onde o cosmos é nosso vizinho, o AstroPortal é sua janela para o universo. Navegue por dados em tempo real, descubra exoplanetas recém-catalogados e acompanhe as missões interestelares mais ambiciosas da humanidade.
+        </p>
+        <p>
+            Nossa base de dados contém informações sobre mais de 500 bilhões de galáxias e a projeção de mais de 10 mil novos mundos habitáveis. Prepare-se para reescrever a história da exploração espacial.
+        </p>
+
+        <h2>Tecnologias de Salto Hiperespacial</h2>
+        <p>
+            A chave para o futuro reside na tecnologia de dobra temporal. Nossos cientistas estão na vanguarda da pesquisa, buscando a propulsão que encurtará as distâncias cósmicas, permitindo viagens intergalácticas em tempo de vida humano. A próxima era da exploração começa agora.
+        </p>
+    </div>
+    
+    <footer>
+        &copy; 2077 AstroPortal. Todos os direitos reservados. Alimentado por Dados Cósmicos.
+    </footer>
+
 </body>
 </html>
